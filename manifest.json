@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-disk-usage",
+  "name": "Disk Usage",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Analyze and display disk usage statistics for your vault. See total size, file counts, and breakdown by file type.",
+  "author": "William Cheong Weelau",
+  "authorUrl": "https://github.com/divineforge/obsidian-disk-usage",
+  "isDesktopOnly": false
+}
